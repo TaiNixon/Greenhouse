@@ -1,0 +1,248 @@
+[
+  {
+    "id": "cactus",
+    "nome": "Golden ball cactus",
+    "scientifico": "Parodia leninghausii",
+    "stanza": "Acquistata",
+    "resiste_freddo": false,
+    "acquisto": "2025-03-14",
+    "copertina": "foto/lisa.jpg",
+    "descrizione": "Il Notocactus leninghausii, noto anche come Parodia leninghausii, è una pianta grassa sempreverde appartenente alla famiglia delle Cactaceae, originaria delle regioni subtropicali del Brasile meridionale, in particolare nello stato del Rio Grande do Sul. In natura cresce su pendii rocciosi e colline soleggiate, in un habitat caratterizzato da un clima temperato con estati calde e piovose e inverni più freschi ma mai troppo rigidi. ",
+    "cura": {
+      "luce": "Richiede pieno sole o una posizione estremamente luminosa. In casa va posizionata vicino a una finestra esposta a sud/ovest. Con poca luce tende a eziolare.",
+      "acqua": "Primavera ed estate: Annaffia solo quando il terriccio è completamente asciutto fino in fondo al vaso (in media ogni 10-14 giorni). <br>Autunno e inverno: Sospendi quasi del tutto le irrigazioni per permettere il riposo vegetativo (al massimo una volta al mese se tenuta in un ambiente riscaldato).",
+      "concime": "Usa una miscela specifica per cactacee e succulente, molto drenante (con aggiunta di pomice, perlite o sabbia grossolana).",
+      "rinvaso": "Rinvaso in primavera.",
+      "temperatura": "Resiste bene al caldo estivo. In inverno tollera temperature fino a circa 5-8 °C, purché il terriccio sia totalmente asciutto. Non sopporta le gelate."
+    },
+    "consigli": [
+      "Svuota sempre il sottovaso; i ristagni provocano rapidamente marciume radicale."
+    ],
+    "diario": [
+      
+    ]
+  },
+  {
+    "id": "confetto",
+    "nome": "Pianta confetto",
+    "scientifico": "Pachyphytum oviferum",
+    "stanza": "Acquistata",
+    "acquisto": "2024-11-20",
+    "copertina": "foto/mamma.jpg",
+    "descrizione": "Pachyphytum oviferum è una pianta succulenta appartenente alla famiglia delle Crassulacee, endemica del Messico. Esso è provvisto di foglie molto carnose, fiori campaniformi rossi raggruppati in cicinni.",
+    "cura": {
+      "luce": "Richiede pieno sole o luce abbondante e filtrata. Con un'ottima esposizione solare diretta (evitando solo il sole cocente pomeridiano nei mesi più torridi), le foglie mantengono la forma rotonda e assumono sfumature rosa o pesca.",
+      "acqua": "Primavera ed estate: Annaffia solo quando il terriccio è completamente asciutto da diversi giorni. Le foglie immagazzinano molta acqua, quindi tollera la siccità molto meglio dell'eccesso idrico. <br>Autunno e inverno: Riduci drasticamente a una bagnatura sporadica (ogni 4-6 settimane o quando le foglie alla base iniziano ad apparire leggermente meno sode)",
+      "concime": "Necessita di un substrato altamente drenante con almeno il 50-60% di inerti (pomice, lapillo, perlite o ghiaia fine) per favorire la rapida asciugatura delle radici.",
+      "temperatura": "Non tollera il gelo. La temperatura minima ideale è intorno a 7-10 °C. In inverno va tenuta in casa, su un davanzale molto luminoso, lontana da fonti di calore secche (come termosifoni)."
+    },
+    "consigli": [
+      "Cura della pruina: Evita di toccare le foglie con le dita; la patina cerosa che le ricopre funge da schermo solare naturale e, una volta rimossa, non si rigenera sulle foglie vecchie.",
+      "Rimuovi sempre l'acqua in eccesso dal coprivaso verde in ceramica per evitare il marciume radicale."
+    ],
+    "diario": [
+      { "data": "2024-11-20", "nota": "Regalo di un'amica.", "foto": "foto/sansevieria-1.jpg" }
+    ]
+  },
+  {
+    "id": "nonna",
+    "nome": "Pianta fantasma",
+    "scientifico": "Graptopetalum paraguayense",
+    "stanza": "Acquistata",
+    "resiste_freddo": true,
+    "acquisto": "2026-09-24",
+    "copertina": "foto/nonna.jpg",
+    "descrizione": "Graptopetalum paraguayense, chiamato anche “pianta fantasma”, probabilmente per il suo colore verde-grigiastro pallido, è una pianta perenne, erbacea, succulenta originaria del Messico. Consiste in un grappolo di rami legnosi ricurvi che terminano in rosette di foglie grigio-bluastre; raggiunge un’altezza massima di 10-20 centimetri. Oltre ad essere molto facile da coltivare, questa pianta ha anche un potenziale altamente ornamentale grazie alla sua capacità di cambiare colore a seconda della quantità di luce che riceve. Era ritenuto originario del Paraguay (questo è il motivo del suo nome specifico). Più tardi, si resero conto che in realtà proveniva dal Messico centro-orientale, probabilmente Tamaulipas, anche se da allora non sono state trovate piante nel loro presunto ambiente nativo. Ora è diffuso e naturalizzato in Australia.",
+    "cura": {
+      "luce": "Richiede moltissima luce e diverse ore di sole diretto (al mattino o nel tardo pomeriggio). Con una buona esposizione le foglie assumono riflessi rosati o violacei; con poca luce si allungano e perdono compattezza.",
+      "acqua": "Primavera ed estate: Bagna a fondo fino a far uscire l'acqua dai fori di scolo, poi lascia asciugare completamente il terriccio prima di irrigare di nuovo. Autunno e inverno: riduci drasticamente le annaffiature a una volta ogni 3-4 settimane.",
+      "concime": "Necessita di un substrato altamente drenante con almeno il 50-60% di inerti (pomice, lapillo, perlite o ghiaia fine) per favorire la rapida asciugatura delle radici.",
+      "temperatura": "Resiste moderatamente al freddo (può sopportare brevi cali vicini a 0 °C solo se il terriccio è del tutto asciutto), ma teme le gelate prolungate. In inverno è preferibile tenerla in una stanza molto luminosa e fresca (7-12 °C)."
+    },
+    "talee": [
+  {
+    "nome": "Talea 1",
+    "data": "2026-09-10",
+    "foto": "foto/nonnatalea1.jpg",
+    "descrizione": "Prima piccola talea."
+  },
+  {
+    "nome": "Talea 2",
+    "data": "2026-10-02",
+    "foto": "foto/nonnaminitalea.jpg",
+    "descrizione": "Talea minuscola che è partita da una singola foglia."
+  }
+],
+    "consigli": [
+      "Svuota sempre il sottovaso per evitare ristagni.",
+      "Crescendo formerà fusti ricadenti molto decorativi. Se una foglia si stacca, basta appoggiarla sul terreno asciutto per veder spuntare una nuova piantina."
+    ],
+    "diario": [
+      { "data": "2024-11-20", "nota": "Regalo di un'amica.", "foto": "foto/sansevieria-1.jpg" }
+    ]
+  },
+  {
+    "id": "pianta minecraft",
+    "nome": "Delosperma lehmannii",
+    "scientifico": "Corpuscularia lehmannii",
+    "stanza": "Acquistata",
+    "resiste_freddo": false,
+    "acquisto": "2025-03-14",
+    "copertina": "foto/minecraft.jpg",
+    "descrizione": "Appartenente alla famiglia delle Aizoaceae è una pianta succulenta originaria del Sudafrica, caratterizzata da foglie spesse, triquetre (a tre lati) e di un colore verde-glauco (grigio-azzurro)",
+    "cura": {
+      "luce": "Richiede molta luce solare diretta per mantenere una crescita compatta ed evitare che i fusti si allunghino eccessivamente. All'interno, posizionala vicino a una finestra molto luminosa esposta a sud o est.",
+      "acqua": "Bagna solo quando il terreno è completamente asciutto. Questa pianta ha un 'segnale di sete' molto evidente: quando ha bisogno d'acqua, le sue foglie cicciotte tendono a raggrinzirsi leggermente. Dopo averla annaffiata, le foglie torneranno turgide nel giro di 24-48 ore. In inverno riduci al minimo le annaffiature.",
+      "concime": "Utilizza un terreno estremamente drenante (miscela per cactus e succulente con l'aggiunta di lapillo, pomice o perlite). Assicurati che il vaso abbia fori di drenaggio ed evita ristagni d'acqua nel sottovaso.",
+      "temperatura": "Teme le gelate intense. Può tollerare brevi periodi freddi purché il terreno sia completamente asciutto, ma è consigliabile mantenerla sopra i 5-7 °C durante l'inverno."
+    },
+    "consigli": [
+      "Svuota sempre il sottovaso per evitare ristagni.",
+      "Crescendo formerà fusti ricadenti molto decorativi. Se una foglia si stacca, basta appoggiarla sul terreno asciutto per veder spuntare una nuova piantina."
+    ],
+    "diario": [
+      { "data": "2025-03-14", "nota": "Comprata, aveva 4 foglie.", "foto": "foto/monstera-1.jpg" },
+      { "data": "2026-06-02", "nota": "Prima foglia con i buchi!", "foto": "foto/monstera-2.jpg" }
+    ]
+  },
+  {
+    "id": "sicilia",
+    "nome": "Miseria pelosa",
+    "scientifico": "Tradescantia sillamontana",
+    "stanza": "Talea",
+    "resiste_freddo": false,
+    "acquisto": "2025-03-14",
+    "copertina": "foto/sicilia.jpg",
+    "descrizione": "La miseria pelosa (il cui nome scientifico è Tradescantia sillamontana) è una pianta succulenta perenne appartenente alla famiglia delle Commelinaceae, comunemente nota come erba miseria.  Ha foglie carnose e lanceolate di colore verde-grigio, interamente ricoperte da una fitta peluria bianca (tricomi) che le dona un aspetto vellutato. È endemico delle zone aride dello Stato di Nuevo León, nel Messico nordorientale, e si trova anche in Spagna e Italia.",
+    "cura": {
+      "luce": "Ama posizioni molto luminose. Una luce intensa (anche un po' di sole diretto al mattino o nel tardo pomeriggio) aiuta a mantenere i colori vivaci del fusto e la fitta peluria bianca.",
+      "acqua": "Trattala quasi come una pianta succulenta. Annaffia in modo abbondante, ma aspetta che i primi centimetri di terriccio siano completamente asciutti prima di annaffiare di nuovo. Importante: cerca di versare l'acqua direttamente sul terriccio evitando di bagnare le foglie pelose, poiché l'acqua intrappolata nella peluria può favorire marciumi o funghi.",
+      "concime": "Utilizza un terriccio leggero e ben drenante (ad esempio un mix per piante da interno alleggerito con molta perlite o pomice) per evitare ristagni d'acqua che farebbero marcire le radici.",
+      "rinvaso": "Le piante del genere Tradescantia radicano con estrema facilità. Hai due opzioni: <br>In acqua: Immergi la parte inferiore del fusto (il piccolo 'gomito' o nodo curvo alla base) in un bicchierino d'acqua. Cambia l'acqua ogni pochi giorni. Nel giro di 1-2 settimane vedrai spuntare le radici; a quel punto potrai trasferirla in terra. <br>Direttamente in terra: Pianta la base del fusto direttamente in un piccolo vaso con terriccio leggermente umido. Assicurati che il nodo inferiore sia interrato, poiché è da lì che si svilupperanno le nuove radici.",
+      "temperatura": "È una pianta che ama il caldo. Se la tieni all'aperto, ricordati di portarla in casa durante l'inverno, poiché non tollera le gelate o le temperature inferiori ai 10°C."
+    },
+    "consigli": [
+      "Svuota sempre il sottovaso per evitare ristagni.",
+      "Crescendo formerà fusti ricadenti molto decorativi. Se una foglia si stacca, basta appoggiarla sul terreno asciutto per veder spuntare una nuova piantina."
+    ],
+    "diario": [
+      
+    ]
+  },
+  {
+    "id": "carnivora",
+    "nome": "Sarracenia",
+    "scientifico": "Sarracenia leucophylla",
+    "stanza": "Acquistata",
+    "resiste_freddo": true,
+    "acquisto": "2025-03-14",
+    "copertina": "foto/carnivora.jpg",
+    "descrizione": "Sarracenia leucophylla è una pianta carnivora appartenente alla famiglia delle Sarraceniacee. Il ciclo vegetativo è simile a quello delle altre Sarracenia. La pianta vegeta da marzo a novembre, con la peculiarità di produrre gli ascidi più belli e vigorosi nella stagione autunnale. Il portamento di questa pianta è rizomatoso: questi organi (rizomi) che altro non sono che fusti modificati, possono essere più o meno sotterranei e servono per immagazzinare sostanze nutritive che verranno poi utilizzate dalla pianta come sostanze 'starter' in primavera. La specie è endemica degli Stati Uniti sud-orientali (Alabama, Florida, Georgia e Missouri)",
+    "cura": {
+      "luce": "Ha bisogno di sole diretto per molte ore al giorno (almeno 5-6 ore, l'ideale è il pieno sole tutto il giorno). Più sole riceve, più le foglie sviluppano vivaci sfumature rosse o venature marcate. Senza abbastanza luce, la pianta deperisce.",
+      "acqua": "Usa solo acqua piovana, distillata o osmotica (con residuo fisso bassissimo). L'acqua di rubinetto contiene minerali e calcare che uccidono la pianta in breve tempo. Tieni sempre un dito d'acqua nel sottovaso durante la primavera e l'estate. La terra deve essere costantemente fradicia o molto umida.",
+      "concime": "Richiede un substrato poverissimo e acido. Si usa esclusivamente una miscela di torba bionda di sfagno pura (senza concimi o additivi) e perlite (in rapporto 2:1 o 1:1).",
+      "rinvaso": "Rinvaso in primavera.",
+      "temperatura": "Va lasciata sempre all'aperto anche al gelo (resiste benissimo alle temperature invernali italiane). In inverno riduci l'acqua nel sottovaso lasciando il terreno solo umido, senza ristagni eccessivi se gela intensamente."
+    },
+    "consigli": [
+      
+    ],
+    "diario": [
+      { "data": "2025-03-14", "nota": "Comprata, aveva 4 foglie.", "foto": "foto/monstera-1.jpg" },
+      { "data": "2026-06-02", "nota": "Prima foglia con i buchi!", "foto": "foto/monstera-2.jpg" }
+    ]
+  },
+  {
+    "id": "dragonfruit",
+    "nome": "Frutto del drago",
+    "scientifico": "Selenicereus undatus",
+    "stanza": "Talea",
+    "resiste_freddo": false,
+    "acquisto": "2026-11-07",
+    "copertina": "foto/cactustree.jpg",
+    "descrizione": "Selenicereus undatus è una pianta succulenta della famiglia delle Cactaceae. Il suo frutto è conosciuto come frutto del drago (dragon fruit), pitahaya o pitaya. Le cactacee del genere Selenicereus sono originarie delle zone aride neotropicali (Messico, Guatemala, Costa Rica) e sono successivamente state introdotte in America Centrale e in altre zone del mondo. ",
+    "cura": {
+      "luce": "Tienila in una zona molto luminosa, vicino a una finestra (come quella alle sue spalle), evitando il sole diretto troppo forte se non è abituata, ma garantendole tanta luce naturale.",
+      "acqua": "La pitaya è una pianta succulenta/cactacea epifita che teme i ristagni idrici. In autunno e inverno, riduci molto le annaffiature: bagna solo quando il terriccio è ben asciutto in profondità.",
+      "concime": "Sabbia grossolana, perlite o pomice per favorire il drenaggio.",
+      "rinvaso": "In primavera valuta di rinvasarlo aggiungendo sabbia grossolana, perlite o pomice per favorire il drenaggio.",
+      "temperatura": "Soffre il freddo intenso e le gelate prolungate. Tienila al riparo in casa o in un ambiente luminoso non gelido, evitando correnti d'aria fredda."
+    },
+    "consigli": [
+      "Col tempo tende a svilupparsi in altezza e a arrampicarsi o ricadere: quando crescerà, avrà bisogno di un tutore robusto."
+    ],
+    "diario": [
+      
+    ]
+  },
+  {
+    "id": "veleno",
+    "nome": "Albero del latte",
+    "scientifico": "Euphorbia trigona rubra",
+    "stanza": "Talea",
+    "resiste_freddo": false,
+    "acquisto": "2026-11-07",
+    "copertina": "foto/cactusveleno.jpg",
+    "descrizione": "L'Euphorbia trigona 'Rubra' (spesso chiamata Albero del latte o Cactus cattedrale, pur non essendo un vero cactus) è una pianta succulenta ornamentale molto apprezzata per il suo colore rosso-bordeaux e la crescita verticale. Originaria dell'Africa centrale, in particolare delle zone tropicali del Camerun, dove cresce spontaneamente come pianta arbustiva in ambienti semi- aridi.",
+    "cura": {
+      "luce": "Ama la luce intensa e diretta (che risalta la colorazione rossa delle foglie). Non tollera il freddo: mantienila a temperature sopra i 12-15 °C.",
+      "acqua": "Innaffia solo quando il terriccio è del tutto asciutto in primavera/estate. Sospendi o riduci al minimo in inverno.",
+      "concime": "Substrato leggero e molto drenante. Miscela ideale: 50% terriccio per piante grasse e 50% inerti (lapillo, pomice o sabbia grossolana)",
+      "rinvaso": "Lascia cicatrizzare la ferita alla base per 4-7 giorni all'ombra prima di interrarla. Interra la base per 2-3 cm e mantieni il terreno appena unito con nebulizzazioni occasionali finché non radica.",
+      "temperatura": "È una pianta che ama il caldo. Se la tieni all'aperto, ricordati di portarla in casa durante l'inverno, poiché non tollera le gelate o le temperature inferiori ai 10°C."
+    },
+    "consigli": [
+      "Le euforbie contengono un lattice bianco irritante per la pelle e gli occhi. Maneggiala con i guanti"
+    ],
+    "diario": [
+      
+    ]
+  },
+  {
+    "id": "giada",
+    "nome": "Albero della Giada",
+    "scientifico": "Crassula ovata",
+    "stanza": "Talea",
+    "resiste_freddo": false,
+    "acquisto": "2026-11-07",
+    "copertina": "foto/alberogiada.jpg",
+    "descrizione": "Crassula ovata, comunemente nota come albero di giada, è una pianta succulenta appartenente alla famiglia delle Crassulacee, originaria dell'Africa meridionale.",
+    "cura": {
+      "luce": "Ama la luce abbondante e tollera il sole diretto (con una buona esposizione i bordi delle foglie si tingono di rosso).",
+      "acqua": "Innaffia solo a terreno completamente asciutto in primavera-estate, sospendi o riduci a una volta al mese in inverno.",
+      "concime": "Miscela per succulente (50% terriccio universale o di foglie, 50% drenante tra sabbia di fiume, pomice o lapillo).",
+      "rinvaso": "Fai cicatrizzare il taglio per 2-3 giorni. Interra la base per 2 cm in substrato asciutto/appena umido. Radica molto facilmente: inizia a bagnare leggermente solo dopo 10-14 giorni.",
+      "temperatura": "Va riparata in casa in inverno se le temperature scendono sotto i 7-10 °C."
+    },
+    "consigli": [
+    ],
+    "diario": [
+      
+    ]
+  },
+  {
+    "id": "aeonium",
+    "nome": "Aeonium",
+    "scientifico": "Aeonium haworthii",
+    "stanza": "Talea",
+    "resiste_freddo": false,
+    "acquisto": "2026-11-07",
+    "copertina": "foto/rosetta.jpg",
+    "descrizione": "Aeonium haworthii è una pianta succulenta appartenente alla famiglia delle Crassulaceae, endemica delle Isole Canarie. Coltivata come pianta ornamentale nei climi temperati. Questa pianta in condizioni di umidità aumentata, sviluppa radici aeree che escono dal fusto giovane sotto alla rosetta di foglie e si allungano rapidamente (anche 1 cm al giorno) verso il basso e, raggiunto il suolo vi penetrano in profondità dando forza al ramo da cui provengono. Nel tempo queste radici aeree si ingrossano in sezione (diametro) diventando esse stesse fusti simili al fusto originale.",
+    "cura": {
+      "luce": "Ha bisogno di tantissima luce. Le foglie più basse leggermente aperte verso l'esterno e di un verde chiaro indicano che cerca molta luminosità: tienila proprio a ridosso della finestra più luminosa che hai (meglio se esposta a sud o ovest). Se prende sole diretto, le punte possono assumere piacevoli sfumature rosate o violacee.",
+      "acqua": "Innaffia moderatamente quando la terra è secca. Gli Aeonium vanno in riposo vegetativo durante il caldo estivo intenso (in quel periodo vogliono pochissima acqua), mentre crescono attivamente in primavera e autunno.",
+      "concime": "Substrato molto drenante (50% terriccio organico, 50% perlite o lapillo vulcanico fine).",
+      "rinvaso": "Fai cicatrizzare il taglio per 3-4 giorni all'ombra. Inserisci il fusto nel terriccio asciutto per 3-4 cm e attendi una settimana prima di dare la prima acqua spruzzata.",
+      "temperatura": "Va riparata in inverno se le temperature scendono sotto i 5-7 °C."
+    },
+    "consigli": [
+      
+    ],
+    "diario": [
+      
+    ]
+  }
+]
+

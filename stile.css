@@ -1,0 +1,149 @@
+/* ---------- 1. Variabili: colori e font in un posto solo ---------- */
+:root {
+  --sfondo: #f4f6f1;
+  --carta: #ffffff;
+  --testo: #1d2a22;
+  --testo-tenue: #5d6b62;
+  --foglia: #24523b;      /* verde scuro, colore principale */
+  --muschio: #dfe8d9;     /* verde chiaro per sfondi */
+  --fiore: #b23a6f;       /* rosa ciclamino, per i dettagli */
+  --linea: #d3dccf;
+
+  --font-titoli: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-testo: "Newsreader", Georgia, serif;
+}
+
+/* ---------- 2. Base ---------- */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--sfondo);
+  color: var(--testo);
+  font-family: var(--font-testo);
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+h1, h2, h3 { font-family: var(--font-titoli); line-height: 1.15; margin: 0; }
+
+:focus-visible { outline: 3px solid var(--fiore); outline-offset: 2px; }
+
+/* ---------- 3. Testata ---------- */
+.testata { padding: 3rem 1.25rem 1.5rem; max-width: 70rem; margin: 0 auto; }
+.testata h1 { font-size: clamp(2.5rem, 9vw, 5rem); font-weight: 700; color: var(--foglia); letter-spacing: -0.02em; }
+.sottotitolo { margin: .5rem 0 0; color: var(--testo-tenue); font-style: italic; }
+
+main { max-width: 70rem; margin: 0 auto; padding: 0 1.25rem 4rem; }
+
+/* ---------- 4. Ricerca e filtri ---------- */
+.strumenti { display: grid; gap: .75rem; margin-bottom: 1.5rem; }
+
+#ricerca {
+  font: inherit; width: 100%; max-width: 24rem;
+  padding: .6rem .9rem; border: 1px solid var(--linea);
+  border-radius: .5rem; background: var(--carta); color: var(--testo);
+}
+
+.filtri { display: flex; flex-wrap: wrap; gap: .5rem; }
+.filtri button {
+  font: 500 .95rem var(--font-titoli);
+  padding: .4rem .9rem; border-radius: 99px; cursor: pointer;
+  border: 1px solid var(--linea); background: transparent; color: var(--testo);
+}
+.filtri button[aria-pressed="true"] { background: var(--foglia); border-color: var(--foglia); color: #fff; }
+
+/* ---------- 5. Griglia di schede ---------- */
+/* auto-fill: il numero di colonne si adatta da solo alla larghezza dello schermo */
+.elenco { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1.25rem; }
+
+.card {
+  all: unset; /* azzera lo stile standard del bottone */
+  cursor: pointer; display: flex; flex-direction: column;
+  background: var(--carta); border: 1px solid var(--linea); border-radius: .75rem; overflow: hidden;
+}
+.card:focus-visible { outline: 3px solid var(--fiore); outline-offset: 2px; }
+.card:hover .card-nome { color: var(--fiore); }
+
+/* Contenitore foto: se l'immagine manca resta lo sfondo verde con la fogliolina */
+.foto {
+  position: relative; aspect-ratio: 4 / 5; background: var(--muschio);
+  display: grid; place-items: center; overflow: hidden;
+}
+.foto::before { content: "🌿"; font-size: 3rem; opacity: .5; }
+.foto img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.foto img.mancante { display: none; }
+
+.card-testo { padding: .9rem 1rem 1.1rem; }
+.card-nome { font-size: 1.35rem; font-weight: 700; }
+.card-scientifico { font-style: italic; color: var(--testo-tenue); font-size: 1rem; }
+.card-info { margin-top: .5rem; font-size: .95rem; color: var(--testo-tenue); }
+.card-info .sete { color: var(--fiore); }
+
+.vuoto { grid-column: 1 / -1; color: var(--testo-tenue); font-style: italic; }
+
+/* ---------- 6. Finestra di dettaglio ---------- */
+dialog {
+  width: min(44rem, 100% - 1.5rem); max-height: 92vh; padding: 0;
+  border: none; border-radius: .9rem; background: var(--carta); color: var(--testo);
+}
+dialog::backdrop { background: rgba(20, 35, 27, .6); }
+dialog[open] { animation: apri .18s ease-out; }
+@keyframes apri { from { opacity: 0; transform: translateY(8px); } }
+
+.chiudi {
+  position: sticky; top: .5rem; float: right; margin: .5rem .5rem 0 0; z-index: 2;
+  font: 700 1rem var(--font-titoli); padding: .4rem .8rem; border-radius: 99px;
+  border: none; background: var(--testo); color: #fff; cursor: pointer;
+}
+
+.dettaglio-foto { aspect-ratio: 16 / 10; }
+.dettaglio-corpo { padding: 1.25rem 1.5rem 2rem; }
+.dettaglio-corpo h2 { font-size: 2rem; color: var(--foglia); }
+.dettaglio-corpo h3 { font-size: 1.15rem; margin: 1.75rem 0 .6rem; }
+.dettaglio-corpo p { margin: .75rem 0 0; max-width: 62ch; }
+
+/* Cura rapida: tabella di coppie voce / valore */
+.cura { display: grid; grid-template-columns: auto 1fr; gap: .5rem 1rem; margin: 0; }
+.cura dt { font-family: var(--font-titoli); font-weight: 500; white-space: nowrap; }
+.cura dd { margin: 0; }
+
+.consigli { padding-left: 1.2rem; margin: 0; }
+.consigli li { margin-bottom: .4rem; max-width: 62ch; }
+
+/* Diario: linea del tempo con le foto */
+.diario { list-style: none; padding: 0; margin: 0; border-left: 2px solid var(--linea); }
+.diario li { padding: 0 0 1.25rem 1rem; position: relative; }
+.diario li::before {
+  content: ""; position: absolute; left: -6px; top: .55rem;
+  width: 10px; height: 10px; border-radius: 50%; background: var(--fiore);
+}
+.diario time { font-family: var(--font-titoli); font-weight: 500; font-size: .95rem; color: var(--testo-tenue); }
+.diario .foto { aspect-ratio: 4 / 3; max-width: 22rem; border-radius: .5rem; margin-top: .5rem; }
+
+/* Tag */
+.tags { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: .6rem; }
+.tag {
+  font: 500 .8rem var(--font-titoli);
+  padding: .15rem .6rem; border-radius: 99px;
+  background: var(--muschio); color: var(--foglia);
+}
+
+/* Talee: fila di schede che scorre di lato */
+.talee {
+  list-style: none; margin: 0; padding: 0 0 .75rem;
+  display: flex; gap: 1rem;
+  overflow-x: auto; scroll-snap-type: x mandatory;
+}
+.talea {
+  flex: 0 0 15rem; scroll-snap-align: start;
+  border: 1px solid var(--linea); border-radius: .6rem; overflow: hidden;
+}
+.talea .foto { aspect-ratio: 4 / 3; }
+.talea-testo { padding: .7rem .8rem .9rem; }
+.talea-testo time { display: block; font-size: .85rem; color: var(--testo-tenue); }
+.dettaglio-corpo .talea-testo p { margin: .3rem 0 0; font-size: 1rem; line-height: 1.4; }
+
+@media (prefers-reduced-motion: reduce) {
+  dialog[open] { animation: none; }
+}

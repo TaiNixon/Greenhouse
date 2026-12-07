@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <!-- Fa adattare la pagina allo schermo del telefono -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La Serra del Tai</title>
+
+  <!-- Font da Google Fonts (se non si caricano, il browser usa quelli di riserva) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="stile.css">
+</head>
+<body>
+
+  <header class="testata">
+    <h1>La Serra del Tai</h1>
+    <p id="conteggio" class="sottotitolo"></p>
+  </header>
+
+  <main>
+    <!-- Ricerca e filtro per stanza -->
+    <div class="strumenti">
+      <input id="ricerca" type="search" placeholder="Cerca una pianta" aria-label="Cerca una pianta">
+      <div id="filtri" class="filtri" role="group" aria-label="Filtra per stanza"></div>
+    </div>
+
+    <!-- Qui JavaScript inserisce le schede -->
+    <section id="elenco" class="elenco" aria-live="polite"></section>
+  </main>
+
+  <!-- Finestra di dettaglio: si apre cliccando una scheda -->
+  <dialog id="scheda" aria-label="Dettaglio pianta"></dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
